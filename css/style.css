@@ -56,3 +56,11 @@ input, textarea { width: 100%; padding: 0.7rem; border: 1px solid #5A5A5A; borde
   .hero h1 { font-size: 1.7rem; }
 }
 
+
+/* Card hover effect */
+.card { transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
+.card img { transition: transform 0.35s ease; }
+.card:hover, .card:focus-within { transform: translateY(-8px); box-shadow: 0 14px 28px rgba(59, 42, 26, 0.3); border-color: #7A2E12; }
+.card:hover img { transform: scale(1.06); }
+.card { overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .card, .card img { transition: none; } .card:hover, .card:focus-within, .card:hover img { transform: none; } }
